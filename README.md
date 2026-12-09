@@ -17,5 +17,5 @@ Teams, cars, drivers in the game world and sponsors are invented. The history ar
 
 ## Credits
 - Track maps use data © OpenStreetMap contributors (ODbL).
-- Fonts: Inter and Russo One (SIL Open Font License 1.1).
+- Fonts: Lato, Inter and Russo One (SIL Open Font License 1.1).
 - Built with Microsoft .NET and WebView2.
