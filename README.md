@@ -13,7 +13,7 @@ Your career is saved on your PC and kept through updates. Nothing about you or y
 
 ## Please note
 This is a fan-made prototype. It is not affiliated with or endorsed by Supercars, any team, driver, manufacturer or media outlet.
-Teams, cars, drivers in the game world and sponsors are invented. The history archive retells real events in our own words.
+Teams, cars and sponsors are invented. Drivers carry made-up, playful sound-alike names in the spirit of the sport; they are not the real people and nothing they say or do in the game is real. The history archive retells real events in our own words.
 
 ## Credits
 - Track maps use data © OpenStreetMap contributors (ODbL).
